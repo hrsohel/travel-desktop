@@ -32,3 +32,4 @@
 # typescript
 /nextjs/*.tsbuildinfo
 /nextjs/next-env.d.ts
+config.bat
